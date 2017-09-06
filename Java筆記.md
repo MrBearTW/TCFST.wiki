@@ -1,4 +1,9 @@
-8種型態
+### 那些J什麼的
+JDK{JRE[JVM]}
+JDK Java SE Development Kits開發工具{JRE Java執行環境[JVM Java虛擬機器]}
+Java EE  ：  Java Platform,Enterprise Edition(包含JSP Servlet)
+
+### 8種型態
 
     整數       浮點數         字元     布林
 8   byte                             boolean
@@ -22,7 +27,7 @@ ADSL = ?? bps (加網路衰減除以10)
 123+123=
 可能是123123或246
 
-邏輯運算
+### 邏輯運算
 ==  是否等於
 !=  是否不等於
 
@@ -30,7 +35,7 @@ ADSL = ?? bps (加網路衰減除以10)
 && 一者為false，則全為false
 || 一者為true ，則全為true
 
-位元運算(7個)
+### 位元運算(7個)
 
       128 64  32  16  8  4  2  1
     7   0  0   0   0  0  1  1  1
@@ -51,16 +56,53 @@ ___________________________________
 1 XOR 1   0
 不一樣1  一樣0
 
-0正1負
+開頭 0正1負
 01111111 +127
 10000000 -128
 
 ~ 補數
 
->>右移
-<<左移
+>>右移  右移後  其他補原本的0或1
+<<左移  左移後  其他補0
 
 >>>正右移
 
+
 ++i  先取值，再加一
 i++  先加一，再取值
+
+
+## 流程控制
+敘述式
+選擇式
+迴圈式
+
+### if else
+
+### switch
+只能判斷 byte short int char String Enum
+
+### for(  ;  ;  )
+for( 1 ; 2 ; 4 ){3}
+for(初始值;布林判斷式;計算){執行}
+
+1
+while(2)
+(34)
+
+break     跳離最接近的迴圈
+continue  跳過最接近的迴圈一次
+
+b_label:{}  break b_label
+c_label:
+
+
+# Ch4 認識物件
+套件(package)
+  └類別(class)  ------->產出物件
+    ├屬性(field)
+    ├建構子(constructor)
+    └方法(method)
+Ex.   Date  date    =        new         Date();
+ //  類別  物件    指派   跟記憶體要空間  建構子
+ // class object
