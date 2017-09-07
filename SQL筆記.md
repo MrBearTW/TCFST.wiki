@@ -1,0 +1,24 @@
+UML
+參考資料
+[https://github.com/macdidi5/UMLTutorial](https://github.com/macdidi5/UMLTutorial)
+[http://tx.liberal.ntu.edu.tw/InfoMgt/Jx/IS_IM/UML.htm](http://tx.liberal.ntu.edu.tw/InfoMgt/Jx/IS_IM/UML.htm)
+
+線上網頁空間(有MySQL)
+https://www.000webhost.com/free-website-sign-up
+
+
+phpMyAdmin  網路介面使用
+http://127.0.0.1/
+
+#
+
+>C:\AppServ\MySQL\bin\mysql.exe  -u root -p
+
+>show databases;
+所有DB
+
+>use mysql
+使用
+
+>describe user;
+使用者
