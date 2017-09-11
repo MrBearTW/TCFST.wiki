@@ -103,6 +103,7 @@ c_label:
     ├屬性(field)
     ├建構子(constructor)
     └方法(method)
+
 Ex.   Date  date    =        new         Date();
  //  類別  物件    指派   跟記憶體要空間  建構子
  // class object
@@ -138,3 +139,17 @@ int [][] array= new int [2][3]
 private是限制在同一個class
 
 執行時若是用到其他class類別，其他class類別會自動再compile一次
+
+### 類別修飾詞
+public 不限制
+protected
+(default空白)
+private 同一個class
+
+## this
+這個class類別的
+
+## 建構子(Constructor)
+用處：初始類別時可以給它一些屬性
+1.
+
