@@ -99,7 +99,7 @@ c_label:
 
 # Ch4 認識物件
 套件(package)
-  └類別(class)  ------->產出物件
+  └類別(class)------->產出物件
     ├屬性(field)
     ├建構子(constructor)
     └方法(method)
@@ -108,3 +108,33 @@ Ex.   Date  date    =        new         Date();
  // class object
 
 
+陣列預設，值是0，布林值是false
+
+二維陣列
+int [][] array= new int [2][3]
+一維      二維
+[0]      [0][1] [0][2] [0][3] 
+[1]      [1][1] [2][2] [3][3] 
+
+## 字串
+字串物件一旦建立，就無法更動物件中的內容
+== 比較字串是比較記憶體位置
+要比較內容要equals
+用+ 相加字串隱含NEW的效果
+
+## 物件封裝(課本CH5 老師PPTCH6)
+
+物件導向
+1.封裝  2.繼承  3.多型
+
+設計一個類別
+類別名稱||屬性1,屬性2||方法1,方法2
+
+屬性field盡量設計成private
+方法method盡量設計成public
+
+建構子要和類別名稱一樣
+
+private是限制在同一個class
+
+執行時若是用到其他class類別，其他class類別會自動再compile一次
