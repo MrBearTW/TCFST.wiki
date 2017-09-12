@@ -104,6 +104,9 @@ c_label:
     ├建構子(constructor)
     └方法(method)
 
+System.out.println
+類別.  屬性.  方法
+
 Ex.   Date  date    =        new         Date();
  //  類別  物件    指派   跟記憶體要空間  建構子
  // class object
@@ -162,3 +165,17 @@ private 同一個class
 優先於程式而先存在
 
 加了static 就不會個別雍有 變成共用
+
+屬性剛好是物件就可以一直...串下去
+方法不會寫在方法裡面
+
+## 重載(Overload)
+同方法名稱，不同方法
+多個類似方法使用統一名稱，帶入參數不同而自動呼叫對應方法
+
+類別名稱.方法()
+類別名稱.屬性()
+加了static就可以直接呼叫
+
+### 垃圾清理
+寫Java語言不控制記憶體，JVM會自動處理
