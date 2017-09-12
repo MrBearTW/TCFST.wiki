@@ -160,3 +160,5 @@ private 同一個class
 
 ## Static
 優先於程式而先存在
+
+加了static 就不會個別雍有 變成共用
