@@ -9,9 +9,10 @@ REPL Read-Eval-Print-Loop = Python Shell
 
 保留字Keywords只有Non True False是大寫
 
-每一個.py黨本身就是一個模組Module
+每一個.py檔本身就是一個模組Module
 
 套件Package資料夾內要建立一個__init__.py的檔案，空白也沒關係
+多個模組+設定檔=套件
 
 進入REPL
 >import sys
@@ -26,3 +27,13 @@ REPL Read-Eval-Print-Loop = Python Shell
 
 
 # Ch3
+[]List清單(陣列)
+vs.
+{}Set集合  無加入的順序，且不能重複
+vs.
+()Tuple 建立後就不能變動了
+
+{'':}Dict字典 {'A':5566,'B':9487}
+
+
+
