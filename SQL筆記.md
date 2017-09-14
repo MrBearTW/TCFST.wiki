@@ -6,6 +6,8 @@ UML
 線上網頁空間(有MySQL)
 https://www.000webhost.com/free-website-sign-up
 
+不錯SQL教學網站
+http://www.1keydata.com/tw/sql/sql.html
 
 phpMyAdmin  網路介面使用
 http://127.0.0.1/
