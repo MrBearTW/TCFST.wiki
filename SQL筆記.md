@@ -22,3 +22,10 @@ http://127.0.0.1/
 
 >describe user;
 使用者
+
+
+union是加法
+join是乘法
+
+
+線性結構
