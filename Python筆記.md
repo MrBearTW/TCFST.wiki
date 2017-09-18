@@ -2,7 +2,7 @@
 學3.5之後就對了，2就先放生
 
 安裝預設會裝到C:\Users\user\AppData\Local\Programs\Python
-不是ProgramFile
+不是一般的ProgramFile
 
 # Ch2
 REPL Read-Eval-Print-Loop = Python Shell
@@ -27,6 +27,29 @@ REPL Read-Eval-Print-Loop = Python Shell
 
 
 # Ch3
+type()  知道型態
+int(True)=1    T和F要大寫
+int(False)=0
+oct()   轉八進位
+hex()   轉十二進位
+bin()   轉二位
+ord('')  求編碼
+bool() 0、空值、空字串、空Tuple、空字典、空清單-->回傳False，其他回傳True
+複數型態 a + 3j  型態為complex  (因為i常被拿去做電流相關用途)
+
+\\ 反斜線
+\n 換行
+\0 空字元
+\t TAB
+
+print('',sep=' ',end='\n')  
+end預設是換行，不換的話end=''就可
+sep分隔預設是空一格
+
+%%才能在字串中使用%
+
+{}佔位符號
+
 []List清單(陣列)
 vs.
 {}Set集合  無加入的順序，且不能重複
