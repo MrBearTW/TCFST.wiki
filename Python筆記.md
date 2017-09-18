@@ -1,5 +1,5 @@
 # Ch1
-學3.5之後就對了，2就放先放生
+學3.5之後就對了，2就先放生
 
 安裝預設會裝到C:\Users\user\AppData\Local\Programs\Python
 不是ProgramFile
@@ -36,4 +36,11 @@ vs.
 {'':}Dict字典 {'A':5566,'B':9487}
 
 
+
+# Ch4 
+縮排決定結構  Tab Space不要開玩笑亂用
+
+for in :
+
+https://googoodesign.gitbooks.io/-ezpython/content/chapter_2.html
 
