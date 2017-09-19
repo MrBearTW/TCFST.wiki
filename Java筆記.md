@@ -101,7 +101,7 @@ c_label:
 套件(package)
   └類別(class)------->產出物件
     ├屬性(field)
-    ├建構子(constructor)
+    ├建構子(constructor)        //建構子第一個字小寫之後大寫，駝峰式命名法
     └方法(method)
 
 System.out.println
@@ -179,3 +179,30 @@ private 同一個class
 
 ### 垃圾清理
 寫Java語言不控制記憶體，JVM會自動處理
+
+# 課本CH.6 PPTCH.8
+
+Override重新定義
+
+    Override時，子類別方法的存取範圍只能大於或等於父類別原方法，例如private的
+    父類別存取範圍，可用protected或public來改寫子類別方法的存取範圍。但是若
+    原本父類別就是public的存取範圍，就無法以protected或private來改寫子類別方法
+    。簡言之，範圍大小順序為public、protected、(default)、private，Override
+    只能改寫成大於等於原本的存取範圍。
+
+
+super.   是繼承
+acc.    是製造一個新的
+
+Account acc = new Account("9487-8989174",1000);
+System.out.println(acc.getAccountNumber());
+
+
+多型 Polymorphism
+
+
+抽象類別
+
+interface
+
+package
