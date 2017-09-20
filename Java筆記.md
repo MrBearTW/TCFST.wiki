@@ -145,8 +145,8 @@ private是限制在同一個class
 
 ### 類別修飾詞
 public 不限制
-protected
-(default空白)
+protected  有繼承關係
+(default空白) 同一個Package
 private 同一個class
 
 ## this
@@ -180,9 +180,24 @@ private 同一個class
 ### 垃圾清理
 寫Java語言不控制記憶體，JVM會自動處理
 
-# 課本CH.6 PPTCH.8
 
-Override重新定義
+
+
+# 課本CH.6 pptCH.8 繼承、多型
+extend
+
+
+沒有小括號的通常是屬性
+父類別不能繼承子類別
+屬性盡量加private，但加了private子類別
+protected有繼承關係就可以取用到
+自計的建構子會叫用父類別的建構子
+
+extend object
+一定會找到繼承.object
+object內的方法都要會
+
+方法 Override 重新定義
 
     Override時，子類別方法的存取範圍只能大於或等於父類別原方法，例如private的
     父類別存取範圍，可用protected或public來改寫子類別方法的存取範圍。但是若
@@ -198,8 +213,36 @@ Account acc = new Account("9487-8989174",1000);
 System.out.println(acc.getAccountNumber());
 
 
+
+final可加三個地方
+1.final放在class 代表禁止繼承
+2.final放在field 代表禁止改值
+3.final放在method代表禁止override
+
+[類別的宣告]
+public + final + class + 類別名稱 extends 父類別 implements 介面1 , 介面2 
+( )
+{}
+[屬性的宣告]
+public      + final + static + 屬性型態 + 屬性名稱 = 值 ;
+protected
+(default)
+privated
+[方法的宣告]
+public      + final + static + 回傳型態 + 方法名稱 (參數型態 參數1 , 參數型態 參數2) throws 例外
+protected                       void
+(default)
+privated
+            {return 特定回傳型態的值;}
+
+
+
 多型 Polymorphism
 
+     object                       動物
+     /   \                       /    \
+String   Integer                虎     兔
+Object o = new String("");   動物 a1 = new 虎();
 
 抽象類別
 
@@ -208,7 +251,9 @@ interface
 package
 
 Java的import像是增加一個path,沒有載入任何東西
-import XXX.YYY.*  *不要亂用，可能會叫到重複的
+import XXX.YYY.*    *不要亂用，可能會叫到重複的
+
+
 
 # 課本PPT-CH.10 
 
