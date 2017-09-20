@@ -206,3 +206,10 @@ System.out.println(acc.getAccountNumber());
 interface
 
 package
+
+Java的import像是增加一個path,沒有載入任何東西
+import XXX.YYY.*  *不要亂用，可能會叫到重複的
+
+# 課本PPT-CH.10 
+
+套件  jsoup unirest
