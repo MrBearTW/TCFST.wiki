@@ -34,3 +34,12 @@ join是乘法
 
   監督式  分類  有或沒有(癌症)
 Clustering  非監督式  分群  有誤差 沒有明確目標  K-means
+
+set autocommit = 1;
+set autocommit = 0;
+show session variables where variable_name = 'autocommit';
+
+
+@@ 是系統變數
+@ 區域變數
+
