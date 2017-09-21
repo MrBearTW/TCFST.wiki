@@ -238,23 +238,59 @@ privated
 
 
 多型 Polymorphism
+一式多型  一個式子服務多種形態
 
      object                       動物
      /   \                       /    \
 String   Integer                虎     兔
 Object o = new String("");   動物 a1 = new 虎();
 
-抽象類別
+### 抽象類別
 
-interface
+類別的完整性排序
+class
+abstract class
+interface           implement後所有的方法都要實作
 
-package
+只能繼承一個父類別，但可以有多個implement介面
+
+### interface
+
+           extends
+class ---------------class
+|
+|implements
+|
+|          extends
+interface------------interface
+
+collection api  <----本身是interface  底下有很多subinterface
+
+Abstract和interface不能直接new，要實作他的類別
+
+## package  課本2-18頁
+完整的套件 + 類別名稱 才能執行
+javac -d . Hello.java   compilejava檔內有套件路徑的要加
+java org.tcfst.Hello    執行套件內的檔案要寫路徑
+
++public     不限制
+#protected  繼承關係
+~(default)  同一個package
+-private    同一個class
+
+通常一個java檔不超過200行
 
 Java的import像是增加一個path,沒有載入任何東西
 import XXX.YYY.*    *不要亂用，可能會叫到重複的
 
+# 課本PPT-CH.10 Exception例外處理
+
+throable   Erro                       記憶體用完/系統有問題
+         └ Exception                  受控制的
+                  └RuntimeException   受檢例外
 
 
-# 課本PPT-CH.10 
+---
+爬蟲知名套件  jsoup unirest
+---
 
-套件  jsoup unirest
