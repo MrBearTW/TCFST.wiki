@@ -42,4 +42,12 @@ show session variables where variable_name = 'autocommit';
 
 @@ 是系統變數
 @ 區域變數
+SET @變數名稱 = 值
+
+SELECT <欄位或函數串列>
+FROM <表格串列>
+WHERE <條件>
+GROUP BY <群組欄位>
+HAVING <群組條件>
+ORDER BY <欄位>
 
