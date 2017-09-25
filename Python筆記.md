@@ -79,8 +79,8 @@ is ,isnot   比較參考的物件
 # Ch4 
 縮排決定結構  Tab Space不要開玩笑亂用
 
-迴圈不會一個F call一個F               
-遞迴        會一個F call一個F                會比較好讀  階乘
+迴圈：不會一個Function call一個Function               
+遞迴：會一個Function call一個Function   會比較好讀  例如做階乘   較耗資源
 
 for in :
 
@@ -113,6 +113,9 @@ __雙底線的效果類似private
 自己念
 
 # Ch7 例外處理 Exception
+處理 "零"
+https://docs.python.org/3.5/library/exceptions.html
+
 raise 類似Java的 throw
 finan
 
