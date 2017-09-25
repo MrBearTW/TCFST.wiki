@@ -79,7 +79,43 @@ is ,isnot   比較參考的物件
 # Ch4 
 縮排決定結構  Tab Space不要開玩笑亂用
 
+迴圈不會一個F call一個F               
+遞迴        會一個F call一個F                會比較好讀  階乘
+
 for in :
 
 https://googoodesign.gitbooks.io/-ezpython/content/chapter_2.html
 
+def 就是定義一個函式
+
+遞迴能避免就避免，很耗資源，很容易記憶體不夠用
+
+python的lamda不是太強大，跳過
+
+模組  global
+    └ 函式  nonlocal(少用)
+        └ 子函式
+
+yield 禮讓 給函式的呼叫
+yield from是個過度字，被async await取代了
+
+
+# Ch5 
+物件導向 封裝 繼承 多型
+
+python class的屬性是黏上去的
+
+self這個類似Java的this
+
+__雙底線的效果類似private
+
+# Ch6 繼承
+自己念
+
+# Ch7 例外處理 Exception
+raise 類似Java的 throw
+finan
+
+http://blog.fukuball.com/lin-xuan-tian-jiao-shou-ji-qi-xue-xi-ji-fa-machine-learning-techniques-di-13-jiang-xue-xi-bi-ji/
+http://martin.zinkevich.org/rules_of_ml/rules_of_ml.pdf?utm_campaign=CodeTengu&utm_medium=web&utm_source=CodeTengu_100
+http://www.cdms.org.tw/index.php/publications/books
