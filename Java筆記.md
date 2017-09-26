@@ -296,3 +296,44 @@ https://www.udemy.com/learn-linux-and-become-linux-professional/?siteID=BoHFIyu6
 ---
 金融數據
 https://www.facebook.com/fusions360/posts/768078560062347
+---
+java import是做註記，沒有載入任何東西
+
+倒資料常用到iterator
+
+iterator沒有實作
+https://docs.oracle.com/javase/7/docs/api/java/util/Collection.html
+Collection extends Iterable
+
+List 
+*.ArrayList   加入或存取較快   一格一格安排放好
+*.LinkedList  做sort排序較快   哪裡有格子就放哪裡串連   可以做addfirst
+
+Set 有自己的排序規則(依Hashcode雜湊編碼)
+
+Set<String>   <>是限定用法
+
+TreeSet是Java SE中唯一實作SortedSet介面的類別
+
+Map 和 Collection是不同家
+
+Hashmap 放put 取get 刪除remove
+https://docs.oracle.com/javase/7/docs/api/java/util/HashMap.html
+
+講到Map就會講到套件常用的Hashtable
+https://docs.oracle.com/javase/7/docs/api/java/util/Hashtable.html
+
+例如System.getProperties() extens hasttable
+https://docs.oracle.com/javase/7/docs/api/java/util/Properties.html
+
+# IO 課本Ch10  PPT.Ch12
+
+https://docs.oracle.com/javase/7/docs/api/java/io/File.html
+
+java.lang 之外的都要自己import
+
+方法後面都要給()  有參數就放進去
+
+# Thread
+
+
