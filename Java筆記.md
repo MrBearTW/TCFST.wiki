@@ -327,13 +327,21 @@ https://docs.oracle.com/javase/7/docs/api/java/util/Hashtable.html
 https://docs.oracle.com/javase/7/docs/api/java/util/Properties.html
 
 # IO 課本Ch10  PPT.Ch12
-
 https://docs.oracle.com/javase/7/docs/api/java/io/File.html
+file在IO底下
+
+IO主體4種
+1.InputStream   位元0和1的資料、通用
+2.OutputStream
+3.Reader        單純文字檔
+4.Writer
+
+
 
 java.lang 之外的都要自己import
-
 方法後面都要給()  有參數就放進去
 
-# Thread
+# Thread 執行緒(線程) 課本Ch11  PPT.Ch13
+
 
 
