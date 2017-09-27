@@ -344,4 +344,4 @@ java.lang 之外的都要自己import
 # Thread 執行緒(線程) 課本Ch11  PPT.Ch13
 
 
-
+synchronized  針對物件
