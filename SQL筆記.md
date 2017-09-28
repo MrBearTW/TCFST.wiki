@@ -51,3 +51,9 @@ GROUP BY <群組欄位>
 HAVING <群組條件>
 ORDER BY <欄位>
 
+
+
+
+cursor 資料指標  15-17
+
+處發程序16章
