@@ -6,10 +6,39 @@ Online
 Streaming
 
 
+## 用CentOS建立master node
+Master node建議8G
+Worker node建議4G
+建立虛擬硬碟>>VMDK格式>>動態配置>>建議48GB>>GPU兩核>>網路一張網卡(『僅限主機』介面卡)
+掛載虛擬光碟(CentOS iso檔案)
 
+啟動虛擬主機>>English>>美式鍵盤>>Basic Storage Devices>>Yes,discard any data
+Hostname:
+Taipei Time
+設定ROOT密碼：
 
-改網路設定
+Creat Custom Layout>>
+1.Mount point:/boot    ext4    200MB    fixed size
+2.選swap後就會反灰    swap    200MB    fixed size
+3.Mount point:/    ext4    Fill to maximum allowable size
 
+>>format>>選Desktop模式
+
+License check
+建立使用者帳號密碼
+選NTP Server
+Kdump選預設
+
+登入
+
+設定網路
+改IPv4
+Address:192.168.56.101
+Netmask:24
+Gateway:192.168.56.1(對應到援主機的虛擬網路卡IP位置)
+
+### 切換成root身份
+>su root
 
 ### 關防火牆
 >setup
@@ -32,11 +61,11 @@ K上J下L左H右
 O寫入新的一行
 I進入編輯模式
 ESC後
-:wq存檔離開
-:q!不存檔離開
+:wq 存檔離開
+:q! 不存檔離開
 '''
 
-改成重開機就會是=1
+改成重新開機就會是=1
 
 
 修改/sys/kernel/mm/redhat_transparent_hugepage/defrag 開機時會讀到的記憶體管理參數(官方建議關閉)
