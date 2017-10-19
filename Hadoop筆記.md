@@ -1,8 +1,12 @@
+# Hadoop note
 
-# YARN
+## YARN有四種模式
 Batch
+
 Interactive
+
 Online
+
 Streaming
 
 
