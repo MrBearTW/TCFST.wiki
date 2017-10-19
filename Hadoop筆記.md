@@ -2,11 +2,8 @@
 
 ## YARN有四種模式
 Batch
-
 Interactive
-
 Online
-
 Streaming
 
 
