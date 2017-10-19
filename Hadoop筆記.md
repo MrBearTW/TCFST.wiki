@@ -1,10 +1,10 @@
 # Hadoop note
 
 ## YARN有四種模式
-Batch
-Interactive
-Online
-Streaming
+Batch<br />
+Interactive<br />
+Online<br />
+Streaming<br />
 
 
 ## 用CentOS建立master node
