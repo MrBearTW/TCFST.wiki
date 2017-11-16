@@ -59,3 +59,6 @@ ORDER BY <欄位>
 cursor 資料指標  15-17
 
 處發程序16章
+
+edX 免費 微軟SQL教學
+https://www.edx.org/course/querying-data-transact-sql-microsoft-dat201x
